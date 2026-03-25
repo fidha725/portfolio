@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fathimath Fidha KP</title>
+
+<style>
+
+/* BACKGROUND */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #EFEBE9;
+
+  background: linear-gradient(-45deg, #3E2723, #4E342E, #6D4C41, #8D6E63);
+  background-size: 400% 400%;
+  animation: bg 12s ease infinite;
+}
+
+@keyframes bg {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 34px;
+}
+
+header p {
+  color: #D7CCC8;
+}
+
+/* GLASS CARDS */
+section {
+  margin: 20px;
+  padding: 25px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+  transition: 0.4s;
+}
+
+/* HOVER */
+section:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* TITLES */
+h2 {
+  border-left: 5px solid #8D6E63;
+  padding-left: 10px;
+  color: #D7CCC8;
+}
+
+/* ADS STYLE BOX */
+.ad-box {
+  background: rgba(255,255,255,0.1);
+  border: 1px dashed #D7CCC8;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* LINKS */
+a {
+  color: #D7CCC8;
+  text-decoration: none;
+}
+
+a:hover {
+  color: white;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  margin-top: 10px;
+  background: #8D6E63;
+  border-radius: 8px;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #BCAAA4;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fathimath Fidha KP</h1>
+  <p>BTech Student | AI & Data Science</p>
+  <p id="typing"></p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a student interested in web development and engineering coding. 
+    Passionate about building creative and useful digital solutions.
+  </p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>
+    BTech in Artificial Intelligence & Data Science<br>
+    Vimal Jyothi Engineering College
+  </p>
+
+  <div class="ad-box">
+    🎓 Studying at Vimal Jyothi Engineering College  
+    Building future with technology 🚀
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <p>HTML, Python</p>
+
+  <div class="ad-box">
+    💡 Continuously learning new tech skills  
+    Web Development | AI | Coding
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <p>
+    <b>ReWear – Reusing Old Clothes into New Fashion</b><br>
+    Sustainable Clothing Reuse Platform
+  </p>
+  <br>
+  <p>
+    <b>Smart Medicine Reminder Box</b>
+  </p>
+
+  <div class="ad-box">
+    🚀 Real-world projects focused on sustainability & innovation
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: fidha4611@gmail.com</p>
+  <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/fathimath-fidha-kp-" target="_blank">
+      Visit Profile
+    </a>
+  </p>
+
+  <a href="mailto:fidha4611@gmail.com" class="btn">Contact Me</a>
+</section>
+
+<footer>
+  © 2026 Fathimath Fidha KP
+</footer>
+
+<script>
+const text = "Future AI Engineer 💻";
+let i = 0;
+
+function typing() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 80);
+  }
+}
+
+typing();
+</script>
+
+</body>
+</html>
